@@ -1,0 +1,6 @@
+{
+  "name": "SkyBridge International Airport",
+  "description": "The premium, state-of-the-art public portal for SkyBridge International Airport (West Africa's leading aviation hub). Access live flights, terminal guides, interactive explorers, parking calculators, and service bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
